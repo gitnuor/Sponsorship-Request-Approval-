@@ -1,0 +1,6 @@
+bin/
+obj/
+node_modules/
+dist/
+wwwroot/uploads/
+.DS_Store
